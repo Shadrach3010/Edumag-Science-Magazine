@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="description" content="EduMag Science - An interactive digital science magazine navigating the future of multimedia learning." />
+    <meta name="author" content="Shadrach E A Hingston" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://edumagscience.com/" />
+    <meta property="og:title" content="EduMag Science - Interactive Magazine" />
+    <meta property="og:description" content="Explore the universe of knowledge with EduMag Science. Featuring interactive experiments, 3D page flips, and immersive multimedia." />
+    <meta property="og:image" content="/vite.svg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://edumagscience.com/" />
+    <meta property="twitter:title" content="EduMag Science - Interactive Magazine" />
+    <meta property="twitter:description" content="Explore the universe of knowledge with EduMag Science. Featuring interactive experiments, 3D page flips, and immersive multimedia." />
+    <meta property="twitter:image" content="/vite.svg" />
+
+    <link rel="manifest" href="/manifest.json" />
+    <title>EduMag Science | Interactive Digital Magazine</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

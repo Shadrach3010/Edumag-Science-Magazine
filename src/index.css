@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-dark text-slate-800 antialiased overflow-hidden;
+    font-feature-settings: "cv11", "ss01";
+  }
+}
+
+/* Custom 3D Page Flip Styles */
+.stf__wrapper {
+  perspective: 1500px;
+}
+
+.page-content {
+  @apply bg-paper h-full w-full shadow-page overflow-y-auto relative;
+  /* Realistic paper texture overlay could go here */
+}
+
+/* Scrollbar hiding for clean UI */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-600 rounded-full;
+}

@@ -1,7 +1,7 @@
 import React, { forwardRef } from 'react';
 import PageWrapper from '../common/PageWrapper';
 
-import Lab from "../../assets/Lab.jpg"
+import Lab from "../../assets/lab.jpg"
 
 const FeatureSpread = forwardRef((props, ref) => {
     const { title, subtitle, image, children, number } = props;
